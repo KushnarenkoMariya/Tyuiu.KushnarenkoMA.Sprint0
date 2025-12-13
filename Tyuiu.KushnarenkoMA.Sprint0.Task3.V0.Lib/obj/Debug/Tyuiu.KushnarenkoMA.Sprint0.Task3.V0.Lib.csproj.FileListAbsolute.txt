@@ -1,0 +1,6 @@
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\bin\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.dll
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\bin\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.pdb
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\obj\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.csproj.AssemblyReference.cache
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\obj\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.csproj.CoreCompileInputs.cache
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\obj\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.dll
+C:\Users\mmmta\source\repos\Tyuiu.KushnarenkoMA.Sprint0\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib\obj\Debug\Tyuiu.KushnarenkoMA.Sprint0.Task3.V0.Lib.pdb
